@@ -1,153 +1,175 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&pause=1000&color=0E75B6&center=true&vCenter=true&width=550&lines=Hi+%F0%9F%91%8B%2C+I'm+Noluthando;Software+Engineering+Student;Full+Stack+Web+Developer+%F0%9F%92%BB;Building+Solutions+That+Matter+%F0%9F%9A%80" alt="Typing SVG" />
-</div>
 
-<h3 align="center">💻 Software Engineering | 🌐 Full Stack Development | 📱 Mobile App Development</h3>
+<h1 align="left">Noluthando Sekhula</h1>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Noluthando-2018&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+<p align="left">
+  Software Engineering Student · Full-Stack Developer · Mobile Development
 </p>
 
----
-
-### ✨ About Me
-
-- 🎓 Software Engineering student at **Konya Technical University, Türkiye**
-- 💻 Interested in full-stack web development and building practical applications
-- 📱 Developing mobile applications with **React Native**
-- 🔌 Exploring external API integration and data-driven application features
-- 🧠 Contributing to **NeuroScan**, a collaborative AI-powered brain MRI analysis project
-- 🌱 Always learning, building, and improving my software engineering skills
-
----
-
-### 🚀 Featured Projects
-
-#### 🧠 [NeuroScan-AI-Assisted Neurological Disease Analysis Platform](https://github.com/Noluthando-2018/NeuroScan)
-
-🚧 **Status: In Progress**
-
-A collaborative, ongoing project combining web development and artificial intelligence to support brain tumor analysis and clinical decision-making using MRI scans. The platform aims to connect doctors and patients with AI-assisted analysis, prediction results, and visual explanations.
-
-**My Contributions:**
-- **Web Application:** Developing doctor and patient interfaces, application workflows, and patient and case management features.
-- **Backend & Database:** Working on backend functionality and database integration.
-- **AI Model Development:** Developing a brain tumor resectability prediction model to classify surgical outcomes as Gross Total Resection (GTR) or Subtotal Resection (STR).
-- **AI Integration:** Working on connecting AI-generated predictions with the web application to present results to users.
-
-**Project Components:**
-- Brain tumor classification using MRI scans
-- Radiomics-based prediction and explainable AI (XAI)
-- Surgical resectability prediction
-- AI-powered chatbot and translation
-- Doctor and patient web interface
-
-**Technologies:** React · JavaScript · Backend Development · Database Management · Deep Learning · Computer Vision · Explainable AI
-
-*NeuroScan is an ongoing collaborative project. Different team members contribute to the web application and AI components. The linked repository contains the web application, while the AI models are developed separately as part of the wider project.*
-
-#### 🌐 [Personal Portfolio — Full Stack Web Application](https://github.com/Noluthando-2018/FUTURE_FS_01)
-
-A portfolio website developed as part of my full-stack web development experience.
-
-- React frontend
-- Node.js and Express backend
-- MySQL database integration
-- Contact form and email functionality
-
-#### 📋 [Mini CRM — Customer Relationship Management](https://github.com/Noluthando-2018/FUTURE_FS_02)
-
-A full-stack application for managing leads and tracking customer interactions.
-
-- Lead management and status updates
-- Notes and JWT-based authentication
-- Frontend-to-backend API integration
-- MySQL database
-
-#### 🛍️ [Kota King — Local Business Website](https://github.com/Noluthando-2018/FUTURE_FS_03)
-
-A website built to give a local business an online presence.
-
-- HTML, CSS, and JavaScript
-- Interactive website functionality
-- Published using GitHub Pages
-
----
-
-### 📱 Projects in Progress
-
-#### 🌦️ LocalCast — Weather App
-
-A weather application built with **React Native**, integrating external APIs to retrieve weather information.
-
-**Technologies:** React Native · External APIs
-
-#### 🏡 Airbnb Clone — Accommodation App
-
-An accommodation application inspired by Airbnb, built with **React Native** and using external APIs.
-
-**Technologies:** React Native · External APIs
-
-#### 🛒 AuraBlue — Online Shopping App
-
-An online shopping application built with **React Native**, integrating external APIs.
-
-**Technologies:** React Native · External APIs
-
-*Repository links will be added when these projects are published on GitHub.*
-
----
-
-### 💼 Internship Experience
-
-**Future Interns — Full Stack Web Development**
-- Developed practical web applications using frontend and backend technologies.
-- Worked with React, Node.js, Express, MySQL, and authentication.
-- Built projects focused on real-world web development skills.
-
-**Excelerate — Data Visualization Trainee**
-- Participated in an international remote internship focused on data visualization.
-- Collaborated with an international team to explore and visualize data.
-- Recognized as a **Star Performer** during the internship.
-
-
-
----
-
-### 🛠️ Languages & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,reactnative,nodejs,express,mysql,java,python,git,github,docker,vscode" alt="Languages and tools" />
-</p>
-
----
-
-### 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/Noluthando-2018">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+<p align="left">
   <a href="https://www.linkedin.com/in/noluthando-sekhula-7a2572383">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Noluthando-2018">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-### 📊 GitHub Stats
+## About
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Noluthando-2018&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noluthando-2018&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
+I'm a Software Engineering student at Konya Technical University, Türkiye, interested in building web and mobile applications.
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Noluthando-2018&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</div>
+I enjoy working across the development process, from designing user interfaces to integrating APIs and working with databases. Most of my projects are opportunities to explore new technologies and put what I learn into practice.
+
+Currently focused on:
+- Full-stack web development
+- Mobile application development with React Native
+- REST API integration and backend development
+- Machine learning applications and computer vision
 
 ---
 
-<div align="center">
-  ✨ <i>"Building today, learning every day, creating solutions for tomorrow."</i> ✨
-</div>
+## Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css" />
+</p>
+
+**Frameworks & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,reactnative,nodejs,express,mysql,supabase,git,github,docker,vscode" />
+</p>
+
+---
+
+## Featured Projects
+
+### NeuroScan | Brain MRI Analysis Platform
+
+[Repository](https://github.com/Noluthando-2018/NeuroScan)
+
+**An ongoing collaborative project combining medical imaging, machine learning and web development.**
+
+NeuroScan aims to provide a platform where doctors can manage patient cases and access AI-assisted brain MRI analysis.
+
+**My contributions:**
+- Developing the doctor and patient interfaces.
+- Working on patient management and application workflows.
+- Integrating the web application with the API developed by another team member.
+- Developing a 2.5D EfficientNet-B0 model for predicting surgical resectability (GTR vs STR).
+- Working on the integration and presentation of AI model results.
+
+**Other project components:**
+- Brain MRI classification.
+- Alzheimer's disease stage classification using EfficientNet-B0.
+- Radiomics-based analysis and explainable AI.
+- Grad-CAM visual explanations.
+- AI-powered chatbot and translation.
+
+**Technologies:** React, JavaScript, Python, PyTorch, EfficientNet-B0, Computer Vision.
+
+*The project is developed by a four-person team. AI components and the web application are maintained in separate development areas.*
+
+---
+
+### Personal Portfolio | Full-Stack Web Application
+
+[Repository](https://github.com/Noluthando-2018/FUTURE_FS_01)
+
+A portfolio website with a functional contact system, built as part of my full-stack development experience.
+
+- Developed the frontend using React.
+- Built REST API functionality with Node.js and Express.
+- Integrated a MySQL database.
+- Implemented contact form validation and email notifications.
+
+**Technologies:** React, Node.js, Express, MySQL.
+
+---
+
+### Kota King | Local Business Website
+
+[Repository](https://github.com/Noluthando-2018/FUTURE_FS_03)
+
+A website created to give a local business an online presence and make its products and services accessible online.
+
+- Built an interactive website.
+- Developed the interface using HTML, CSS and JavaScript.
+- Published using GitHub Pages.
+
+**Technologies:** HTML, CSS, JavaScript.
+
+---
+
+## Other Projects
+
+### Mini CRM | Customer Relationship Management
+
+[Repository](https://github.com/Noluthando-2018/FUTURE_FS_02)
+
+A full-stack application for managing leads and keeping track of customer interactions.
+
+- Lead management and status tracking.
+- Notes and follow-up management.
+- JWT-based authentication.
+- REST API integration.
+
+**Technologies:** React, Node.js, Express, MySQL, JWT.
+
+---
+
+## Currently Building
+
+**LocalCast | Weather Application**
+
+A React Native weather application using the Open-Meteo API to retrieve and display weather information.
+
+`React Native` `TypeScript` `Open-Meteo` `Zustand`
+
+**Airbnb Clone | Accommodation Application**
+
+A mobile accommodation application inspired by Airbnb, exploring property discovery, maps and booking workflows.
+
+`React Native` `TypeScript` `Expo Router` `Clerk`
+
+**AuraBlue | Online Shopping Application**
+
+A mobile shopping application exploring product browsing, authentication and online payment integration.
+
+`React Native` `TypeScript` `Node.js` `Supabase` `Stripe`
+
+---
+
+## Experience
+
+**Future Interns | Full-Stack Web Development**
+
+- Developed web applications using frontend and backend technologies.
+- Worked with React, Node.js, Express and MySQL.
+- Practised API integration, authentication and database management.
+
+**Excelerate | Data Visualization Trainee**
+
+- Participated in an international remote internship.
+- Collaborated with an international team on data exploration and visualization.
+- Recognized as a Star Performer.
+
+---
+
+## GitHub Activity
+
+<p align="left">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Noluthando-2018&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noluthando-2018&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+---
+
+<p align="left">
+  <sub>Always learning. Always building.</sub>
+</p>
+
